@@ -1,0 +1,11 @@
+{
+  "name": "day1-logger-cpp",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "gtest",
+    "benchmark",
+    "xxhash",
+    "spdlog",
+    "asio"
+  ]
+}
