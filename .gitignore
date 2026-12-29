@@ -1,0 +1,27 @@
+# Generated CMake, vcpkg and Cargo output (all days)
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+CMakeUserPresets.json
+vcpkg_installed/
+target/
+**/*.rs.bk
+
+# Local benchmark exports and profiler recordings; keep results.md
+/day*/runs/
+perf.data
+perf.data.old
+*.profraw
+*.profdata
+
+# Temporary files
+__pycache__/
+*.pyc
+*.tmp
+*.swp
+*~
+.DS_Store
