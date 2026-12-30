@@ -1,2 +1,6 @@
-[workspace]
-members = ["rust-app"]
+[package]
+name = "my_logger"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

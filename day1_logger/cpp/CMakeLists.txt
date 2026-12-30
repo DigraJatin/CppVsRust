@@ -1,11 +1,14 @@
 cmake_minimum_required(VERSION 3.10)
-project(day1_logger_cpp)
-
-# vcpkg integration (manifest mode)
-# CMakePresets.json sets the toolchain file automatically
-
-set(CMAKE_CXX_STANDARD 26)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_CXX_EXTENSIONS OFF)
-
-add_executable(day1_logger_cpp main.cpp)
+project(my_logger)
+set(CMAKE_CXX_STANDARD 20)
+add_library(logger
+    src/logger.cpp
+    include/logger/level.hpp
+    include/logger/record.hpp
+    include/logger/sink.hpp
+    include/logger/logger.hpp
+    include/logger/macros.hpp
+)
+add_executable(logger_test tests/logger_test.cpp)
+target_link_libraries(logger_test PRIVATE logger)
+target_include_directories(logger PUBLIC include)
